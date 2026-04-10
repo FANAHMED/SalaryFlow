@@ -44,9 +44,6 @@ npm install
 ### 3. Start the project
 npm run dev
 
-### 4. Open in your browser
-http://localhost:5173
-
 ---
 
 ## ⚠️ Important Notes
